@@ -1,0 +1,9 @@
+{
+  "name": "英语试卷复盘 P2（SAMPLE ONLY）",
+  "short_name": "英语复盘",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2ea",
+  "theme_color": "#2e6a58"
+}
